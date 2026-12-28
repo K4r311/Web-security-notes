@@ -35,6 +35,7 @@ la commande `id` seule permet d'avoir des infos sur l'utilisateur actuel.
 Pour trouver les variables d'environnement: 
 ``` 
 env 
+cat /proc/1/environ 2>/dev/null | tr '\0' '\n'
 ```
 Pour trouver les commandes qui peuvent être lancées en tant que sudo:
 ```
